@@ -1,20 +1,20 @@
 {
-  "name": "cuequivariance_torch",
-  "package": "cuequivariance-torch",
-  "version": "1.0.0",
-  "title": "مكتبة cuequivariance_torch — مكتبة cuequivariance_torch للغة APL للغة APL",
-  "description": "مكتبة cuequivariance_torch للغة APL. كلمات عربية للغة APL تلف حزمة cuequivariance_torch.",
-  "entry": "cuequivariance_torch_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "cuequivariance-torch"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "cuequivariance_torch"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-cuequivariance_torch"
+ "name": "cuequivariance_torch",
+ "package": "cuequivariance-torch",
+ "version": "1.0.0",
+ "title": "مكتبة cuequivariance_torch للغة APL",
+ "description": "مكتبة cuequivariance_torch للغة APL. كلمات عربية للغة APL تلف حزمة cuequivariance_torch.",
+ "entry": "cuequivariance_torch_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "cuequivariance-torch"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "cuequivariance_torch"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-cuequivariance_torch"
 }
