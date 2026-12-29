@@ -1,3 +1,5 @@
+Last updated: 2026-12-06
+
 # مكتبة cuequivariance_torch للغة APL
 
 مكتبة cuequivariance_torch للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `cuequivariance_torch`.
